@@ -1,0 +1,36 @@
+name: Publish T AIR
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - name: Include the ten web episodes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p web/episodes
+          gh release download esp32-v1 -R "$GITHUB_REPOSITORY" --pattern '*.mp4' --dir web/episodes
+          for number in {01..10}; do test -s "web/episodes/$number.mp4"; done
+      - uses: actions/upload-pages-artifact@v5.0.1
+        with:
+          path: web
+      - uses: actions/deploy-pages@v5.0.1
+        id: deployment
+

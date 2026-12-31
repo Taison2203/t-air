@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <!-- The arms flank the 45 degree shaft at 33 degrees. -->
+  <defs>
+    <path id="arm" d="M7 3h15" transform="rotate(12 7 3)"/>
+    <path id="stem" d="M9 9 28 28"/>
+  </defs>
+  <g fill="none" stroke-linecap="round" stroke-width="4">
+    <use href="#stem" stroke="#121627" stroke-opacity=".5" stroke-width="5.4"/>
+    <use href="#stem" stroke="white"/>
+    <use href="#arm" stroke="#8D10C7"/>
+    <use href="#arm" transform="matrix(0 1 1 0 0 0)" stroke="#216DD0"/>
+  </g>
+</svg>

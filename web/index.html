@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#070709">
+  <title>T AIR — Таир · Дизайнер и разработчик</title>
+  <meta name="description" content="Персональное портфолио Таира. Интерактивные сайты, приложения и моушн-дизайн.">
+  <link rel="preload" href="./field.jpg" as="image">
+  <link rel="icon" href="./t.svg">
+  <script>
+    try {
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches && !navigator.connection?.saveData) {
+        document.documentElement.classList.add('opening')
+        setTimeout(() => document.documentElement.classList.remove('opening'), 5000)
+      }
+    } catch {}
+  </script>
+  <style>html.opening body{visibility:hidden}html.opening #intro{visibility:visible}html.opening{background:#111}</style>
+  <script type="module" crossorigin src="./assets/index-DGSJBf4M.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DusNOL-E.css">
+</head>
+<body>
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="arr" viewBox="0 0 24 24"><path d="M3 12H21M13 4L21 12L13 20"/></symbol>
+  <symbol id="external" viewBox="0 0 24 24"><path d="M4 20 20 4M5 4H20V19"/></symbol>
+  <symbol id="cross" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+</svg>
+<header>
+  <button class="logo" aria-label="Фирменные цвета T AIR" data-label="T AIR brand colours" aria-pressed="false">
+    <svg viewBox="0 0 480 640" aria-hidden="true">
+      <rect width="200" height="73" rx="36.5"/>
+      <path d="M40 159.5h124c26 0 49-13 62-36l28-51c13-23 36-36 62-36h124" stroke="white" stroke-width="73" stroke-linecap="round" fill="none"/>
+      <rect x="200" y="240" width="80" height="400" rx="40"/>
+      <rect x="280" y="128" width="200" height="73" rx="36.5"/>
+    </svg>
+  </button>
+  <nav id="nav">
+    <a href="#work" data-en="Work">Проекты</a>
+    <a href="#series" data-en="Series">Сериал</a>
+    <a href="#forma">Forma</a>
+    <a href="#lab" data-en="Lab">Лаборатория</a>
+    <a href="#about" data-en="About">Обо мне</a>
+  </nav>
+  <div class="actions">
+    <button id="language" aria-label="Switch language"><span>RU</span><span>EN</span></button>
+    <a class="pill" href="#contact"><span data-en="Get in touch">Связаться</span><svg><use href="#external"/></svg></a>
+    <button id="hamburger" aria-controls="nav" aria-expanded="false" aria-label="Меню" data-label="Menu"><i></i><i></i></button>
+  </div>
+</header>
+<main>
+<section id="top">
+  <div id="hero">
+    <div class="panorama">
+      <img src="./field.jpg" fetchpriority="high" alt="">
+      <img src="./falls.jpg" alt="">
+      <img src="./sky.jpg" alt="">
+    </div>
+    <div class="copy">
+      <button id="card-open" aria-haspopup="dialog" aria-controls="business-card">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="1.7" y="4.5" width="20.6" height="15" rx="3"/><circle cx="8" cy="10" r="1.8"/><path d="M4.9 15.8a3.1 3.1 0 0 1 6.2 0M14 10h5m-5 4h3.5"/></svg>
+        <span data-en="Business card">Визитка</span>
+      </button>
+      <h1 aria-label="T AIR"><span>T</span> <span>A</span><span>I</span><span>R</span></h1>
+      <p><span data-en="Web designer and creative">Веб-дизайнер и креативный</span><br><span data-en="developer">разработчик</span></p>
+    </div>
+    <div class="bottom">
+      <a href="#work" class="jump"><span class="round"><svg class="down"><use href="#arr"/></svg></span><span data-en="Explore work">К проектам</span></a>
+      <button class="sound mono"><span class="bars"><i></i><i></i><i></i><i></i><i></i></span><span class="sound-text"></span></button>
+      <div class="scenes">
+        <button aria-pressed="true" aria-label="Поле" data-label="Field"><img src="./field.jpg" alt=""></button>
+        <button aria-pressed="false" aria-label="Водопад" data-label="Waterfall"><img src="./falls.jpg" alt=""></button>
+        <button aria-pressed="false" aria-label="Над облаками" data-label="Above the clouds"><img src="./sky.jpg" alt=""></button>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="work">
+  <div class="heading"><div class="line mono"><span data-en="01 / Portfolio">01 / Портфолио</span><a href="#about" data-en="About me ↓">Обо мне ↓</a></div>
+  <h2 data-en="Selected work">Избранное</h2><sup>(06)</sup></div>
+  <div class="sequence">
+  <div class="stack">
+  <article class="case island">
+    <div class="info">
+      <div class="mono" data-en="01 — Windows app">01 — Windows-приложение</div>
+      <h3>Taisland</h3>
+      <p data-en="A quiet strip at the top of the desktop. Check the calendar, create a QR code or see which app is using the mic without switching windows.">Узкая полоска вверху рабочего стола. Можно открыть календарь, создать QR-код или узнать, какое приложение использует микрофон, не переключая окна.</p>
+      <button class="pill" data-film="taisland"><span data-en="Watch film">Смотреть ролик</span> ▶</button>
+    </div>
+    <div class="stage">
+      <button id="isle" aria-expanded="false" aria-label="Открыть или свернуть календарь" data-label="Toggle calendar">
+        <span><time></time><b>●</b></span>
+        <span class="calendar"></span>
+      </button>
+      <span class="cue mono" data-en="↑ Tap the clock">↑ Нажми на часы</span>
+    </div>
+  </article>
+  <article class="case dash">
+    <div class="dial" aria-hidden="true"></div>
+    <div class="info">
+      <div class="mono" data-en="02 — Productivity">02 — Продуктивность</div>
+      <h3>Tashboard</h3>
+      <p data-en="A Windows shelf for files, clipboard history and a focus timer. Pick one task and give it 25 minutes. The timer here works, too.">Полка для файлов, история буфера обмена и таймер в одной панели Windows. Выбери задачу и дай ей 25 минут. Таймер здесь тоже работает.</p>
+      <button class="pill" data-film="tashboard"><span data-en="Watch film">Смотреть ролик</span> ▶</button>
+    </div>
+    <div class="stage timer">
+      <img src="./tashboard.png" alt="" loading="lazy">
+      <output aria-live="off">25:00</output><small class="timer-state mono" role="status"></small>
+      <div><button id="go" class="pill"></button><button id="reset" data-en="Reset">Сбросить</button></div>
+    </div>
+  </article>
+  <article class="case paper">
+    <div class="binding" aria-hidden="true"></div>
+    <div class="info">
+      <div class="mono" data-en="03 — Interactive website">03 — Интерактивный сайт</div>
+      <h3 data-en="Inspector’s portfolio">Портфолио инспектора</h3>
+      <p data-en="My first portfolio, inspired by Papers, Please. My résumé is a personal file and visitors send a message by stamping an application.">Моя первая визитка по мотивам Papers, Please. Резюме стало личным делом. Чтобы написать мне, посетитель заполняет бланк и ставит печать.</p>
+      <button class="pill" data-film="paper"><span data-en="View screens">Смотреть экраны</span><svg><use href="#external"/></svg></button>
+    </div>
+    <button class="stage" id="stamp" aria-label="Поставить или снять печать" data-label="Stamp or remove stamp" aria-pressed="false">
+      <img src="./desk.jpg" alt=""><strong aria-hidden="true"><canvas width="122" height="27"></canvas></strong>
+      <span class="cue mono" >Поставить печать</span>
+    </button>
+  </article>
+  <article class="case ident">
+    <div class="rain" aria-hidden="true"></div>
+    <div class="info">
+      <div class="mono" data-en="04 — Motion design & sound">04 — Моушн-дизайн и звук</div>
+      <h3>Tair’s Products</h3>
+      <p data-en="The title sequence from the first season finale of Tair’s Education. A wave of characters holds together just long enough to read the name.">Заставка для финала первого сезона Tair’s Education. Волна символов на мгновение собирается в название и осыпается под собственным весом.</p>
+      <button class="pill" id="intro-replay"><span data-en="Play ident">Запустить заставку</span> ▶</button>
+    </div>
+    <button class="stage" id="reel" aria-label="Запустить заставку" data-label="Play ident">
+      <img src="./ident.jpg" loading="lazy" alt=""><i>▶</i>
+    </button>
+  </article>
+  <article class="case series">
+    <div class="info">
+      <div class="mono" data-en="05 — Animated series">05 — Мини-сериал</div>
+      <h3>Tair’s<br>Education</h3>
+      <p data-en="Pixel and I investigate the ESP32. Where did 1.7 volts go? Why does the board restart? Ten episodes about electronics.">Мы с Пикселем исследуем ESP32. Куда исчезли 1,7 вольта? Почему плата перезагружается? Десять серий об электронике.</p>
+      <a href="#episode-01" class="pill" data-watch><span data-en="Watch season 1">Смотреть сезон 1</span> ▶</a>
+    </div>
+    <a class="stage" href="#episode-01" data-watch aria-label="Открыть все 10 серий" data-label="Open all 10 episodes">
+      <img src="./series/01.jpg" alt="">
+      <span class="cue mono" data-en="10 episodes · ESP32">10 серий · ESP32</span>
+    </a>
+  </article>
+  <article class="case forma">
+    <div class="info">
+      <div class="mono" data-en="06 — 5 interactive effects">06 — 5 интерактивных эффектов</div>
+      <h3>Forma</h3>
+      <div class="fx-current mono"><small></small> · <strong></strong></div>
+      <p id="fx-tip" aria-live="polite"></p>
+      <a class="pill" href="https://tairs-forma.middleroadrunner8.chatgpt.site/" target="_blank" rel="noopener noreferrer" id="fx-link"><span data-en="Open Forma">Открыть Forma</span><svg><use href="#external"/></svg></a>
+    </div>
+    <div class="stage" data-fx="0">
+      <div class="fx-panel">
+        <div class="fx-nav">
+          <button class="round" id="fx-prev" aria-label="Предыдущий эффект" data-label="Previous effect"><svg><use href="#arr"/></svg></button>
+          <div class="fx-options" role="group" aria-label="Выбор эффекта" data-label="Choose effect">
+            <button aria-pressed="true"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M1 13Q6 0 12 12T23 11 M1 17Q6 4 12 16T23 15"/></svg><b data-en="Wave">Волна</b></button>
+            <button aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 1V7M12 17V23M1 12H7M17 12H23 M20 12a8 8 0 1 1-16 0 8 8 0 1 1 16 0"/></svg><b data-en="Aim">Прицел</b></button>
+            <button aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 6h2m4 5h2m4 7h2m-3-14h2M4 17h2m3 4h1m9-10h1"/></svg><b data-en="Dust">Пыль</b></button>
+            <button aria-pressed="false" aria-controls="fx-editor" aria-expanded="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0M15 15l6 6"/></svg><b data-en="Lens">Линза</b></button>
+            <button aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M13 9a5 5 0 1 1-10 0 5 5 0 1 1 10 0M21 9a5 5 0 1 1-10 0 5 5 0 1 1 10 0M17 16a5 5 0 1 1-10 0 5 5 0 1 1 10 0"/></svg><b data-en="Colour">Цвет</b></button>
+          </div>
+          <button class="round" id="fx-next" aria-label="Следующий эффект" data-label="Next effect"><svg><use href="#arr"/></svg></button>
+        </div>
+        <div id="fx-editor" hidden>
+          <label for="fx-text" aria-hidden="true">Aa</label>
+          <div class="fx-field"><input type="text" id="fx-text" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="24" enterkeyhint="done" aria-label="Текст под линзой" data-label="Text under the lens" aria-describedby="fx-count"></div>
+          <span id="fx-count">0 / 24</span>
+          <button id="fx-clear" aria-label="Очистить текст" data-label="Clear text"><svg aria-hidden="true"><use href="#cross"/></svg></button>
+        </div>
+      </div>
+      <div class="fx-frame">
+        <button id="fx-scene" aria-label="Взаимодействовать с эффектом" data-label="Interact with the effect"><canvas class="sky"></canvas><canvas class="effect"></canvas></button>
+        <canvas class="fx-out" hidden aria-hidden="true"></canvas>
+      </div>
+    </div>
+  </article>
+  <div class="index" role="group" aria-label="Перейти к проекту" data-label="Go to project">
+    <button aria-label="Taisland">01</button>
+    <button aria-label="Tashboard">02</button>
+    <button aria-label="Портфолио инспектора" data-label="Inspector’s portfolio">03</button>
+    <button aria-label="Tair’s Products">04</button>
+    <button aria-label="Tair’s Education">05</button>
+    <button aria-label="Forma">06</button>
+  </div>
+  <button class="sound mono stack-sound"><span class="bars"><i></i><i></i><i></i><i></i><i></i></span><span class="sound-text"></span></button>
+  </div>
+  </div>
+</section>
+<section id="lab" class="chapter">
+  <div class="line mono"><span data-en="02 / Lab">02 / Лаборатория</span><span>ASCII — 01</span></div>
+  <div class="columns">
+    <div class="tool">
+      <h2 data-en="Type portrait">Портрет из букв</h2>
+      <p data-en="Mix the RGB channels or leave just one on. Your photo stays in this browser.">Смешивай каналы RGB или оставь один. Фото остаётся в твоём браузере.</p>
+      <label><span data-en="Density">Плотность</span><input id="density" type="range" min="40" max="190" value="113"></label>
+      <div class="mixer">
+        <div class="colors" role="group" aria-label="Цветовые каналы" data-label="Colour channels">
+          <button aria-label="Красный" data-label="Red" aria-pressed="true">R</button>
+          <button aria-label="Зелёный" data-label="Green" aria-pressed="true">G</button>
+          <button aria-label="Синий" data-label="Blue" aria-pressed="true">B</button>
+        </div>
+        <output id="mix"></output>
+      </div>
+      <input hidden type="file" accept="image/jpeg,image/webp,image/png" id="upload">
+      <div class="tools"><button class="pill" id="choose" data-en="Choose photo">Выбрать фото</button><button id="save" data-en="Save PNG ↓">Скачать PNG ↓</button></div>
+      <small role="status"></small>
+    </div>
+    <div class="print"><canvas width="1200" height="1440" aria-label="ASCII-портрет" data-label="ASCII portrait"></canvas></div>
+  </div>
+</section>
+<section id="about" class="chapter">
+  <div class="line mono"><span data-en="03 / About me">03 / Обо мне</span><span>KZ &nbsp; <time></time> UTC+5</span></div>
+  <div class="columns">
+    <div class="portrait"><img loading="lazy" src="./script.jpg" alt="Tair"></div>
+    <div>
+      <h2 data-en="I’m Tair.">Я Таир.</h2>
+      <p data-en="I design interfaces, write code and make short films about my projects. I love the moment a little detail makes you want to click again.">Проектирую интерфейсы, пишу код и снимаю короткие фильмы о своих проектах. Люблю, когда из-за одной маленькой детали хочется нажать на кнопку ещё раз.</p>
+      <details><summary data-en="Web design">Веб-дизайн</summary><p data-en="I start with the story, plan the page and shape the typography, colour and rhythm for each screen size.">Начинаю с истории, собираю структуру страницы и подбираю шрифт, цвет и ритм под разные экраны.</p></details>
+      <details><summary data-en="Development">Разработка</summary><p data-en="I turn prototypes into working sites and build tools that keep everyday tasks close at hand.">Превращаю прототипы в работающие сайты и делаю инструменты для повседневных задач на компьютере.</p></details>
+      <details><summary data-en="Motion & sound">Движение и звук</summary><p data-en="I animate titles, plan transitions between screens and match sound to the movement of an interface.">Анимирую титры, ставлю переходы между экранами и подбираю звук под движение элементов интерфейса.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="chapter" id="contact">
+  <div class="line mono"><span data-en="04 / Contact">04 / Связь</span><a href="#top" data-en="Back to top ↑">Наверх ↑</a></div>
+  <a class="talk" href="https://t.me/tair0_bot" target="_blank" rel="noopener noreferrer"><span data-en="Let’s talk">Написать мне</span><svg><use href="#external"/></svg></a>
+  <div class="line"><span>© T AIR 2026</span><a href="https://t.me/tair0_bot" target="_blank" rel="noopener noreferrer">Telegram · @tair0_bot ↗</a></div>
+</footer>
+<dialog id="business-card" aria-label="Визитка Таира" data-label="Tair’s business card">
+  <button id="card-close" class="round" aria-label="Закрыть визитку" data-label="Close business card"><svg aria-hidden="true"><use href="#cross"/></svg></button>
+  <div class="card-desk">
+    <article class="card-paper">
+      <div class="card-top">
+        <img src="./t.svg" width="36" height="48" alt="T AIR">
+        <button id="card-save">
+          <span data-en="Save contact">Сохранить контакт</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M3 15v3a3 3 0 0 0 3 3h12a3 3 0 0 0 3-3v-3"/></svg>
+        </button>
+      </div>
+      <div class="card-identity">
+        <div class="card-name">
+          <h2 data-en="Tair">Таир</h2>
+          <span class="card-private">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 4v3"/></svg>
+            <span data-en="Surname classified">Фамилия засекречена</span>
+          </span>
+        </div>
+        <p class="card-role" data-en="Web designer and creative developer">Веб-дизайнер и креативный разработчик</p>
+        <p class="card-skills" data-en="I build websites and apps, animate interfaces and design sound.">Создаю сайты и приложения, анимирую интерфейсы и работаю со звуком.</p>
+      </div>
+      <div class="card-links">
+        <a class="card-write" href="https://t.me/tair0_bot" target="_blank" rel="noopener noreferrer">
+          <span data-en="Message on Telegram">Написать в Telegram</span><svg aria-hidden="true"><use href="#external"/></svg>
+        </a>
+        <a href="https://github.com/Taison2203" target="_blank" rel="noopener noreferrer">GitHub<svg aria-hidden="true"><use href="#external"/></svg></a>
+        <a href="https://mastodon.social/@tair2203" target="_blank" rel="noopener noreferrer">Mastodon<svg aria-hidden="true"><use href="#external"/></svg></a>
+      </div>
+    </article>
+  </div>
+</dialog>
+<dialog id="intro" autofocus aria-label="Tair’s Products">
+  <video playsinline preload="none" src="./ident.mp4" aria-label="Tair’s Products"></video>
+  <button hidden class="pill" id="intro-play" data-en="Play intro">Смотреть заставку</button>
+  <div class="playbar"><button class="sound mono"><span class="bars"><i></i><i></i><i></i><i></i><i></i></span><span class="sound-text"></span></button><button class="skip mono"><span data-en="Skip">Пропустить</span><svg><use href="#arr"/></svg></button></div>
+  <div class="track"></div>
+</dialog>
+<dialog id="viewer" aria-label="Просмотр проекта" data-label="Project viewer">
+  <button class="round" aria-label="Закрыть" data-label="Close"><svg><use href="#cross"/></svg></button><div></div>
+</dialog>
+<dialog id="cinema" aria-labelledby="season">
+  <div class="cinema-head">
+    <span id="season">Tair’s Education</span>
+    <button class="round" aria-label="Закрыть" data-label="Close"><svg><use href="#cross"/></svg></button>
+  </div>
+  <div class="watch">
+    <div class="player">
+      <video controls playsinline preload="metadata"></video>
+      <p role="status" hidden data-en="Episode unavailable. Check your local ESP32 folder.">Серия недоступна. Проверь локальную папку ESP32.</p>
+    </div>
+    <section>
+      <h2 class="mono" data-en="ESP32 · Season 1">ESP32 · Сезон 1</h2>
+      <ol></ol>
+    </section>
+  </div>
+</dialog>
+</body></html>
+
