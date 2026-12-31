@@ -17,8 +17,8 @@
     } catch {}
   </script>
   <style>html.opening body{visibility:hidden}html.opening #intro{visibility:visible}html.opening{background:#111}</style>
-  <script type="module" crossorigin src="./assets/index-DGSJBf4M.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-DusNOL-E.css">
+  <script type="module" crossorigin src="./assets/index-C6ZzBBmY.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-aroUrZ5w.css">
 </head>
 <body>
 <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -230,37 +230,85 @@
 </main>
 <footer class="chapter" id="contact">
   <div class="line mono"><span data-en="04 / Contact">04 / Связь</span><a href="#top" data-en="Back to top ↑">Наверх ↑</a></div>
-  <a class="talk" href="https://t.me/tair0_bot" target="_blank" rel="noopener noreferrer"><span data-en="Let’s talk">Написать мне</span><svg><use href="#external"/></svg></a>
+  <a class="talk" href="https://t.me/tair0_bot" target="_blank" rel="noopener noreferrer">
+    <span class="talk-copy">
+      <span class="current" data-en="Let’s talk">Написать мне</span>
+      <span aria-hidden="true" data-en="Say hello">Напиши</span>
+      <span aria-hidden="true" data-en="Ask me">Спроси</span>
+      <span aria-hidden="true" data-en="Ask a question">Задай вопрос</span>
+      <span aria-hidden="true" data-en="Find out more">Узнай больше</span>
+    </span>
+    <svg aria-hidden="true"><use href="#external"/></svg>
+  </a>
   <div class="line"><span>© T AIR 2026</span><a href="https://t.me/tair0_bot" target="_blank" rel="noopener noreferrer">Telegram · @tair0_bot ↗</a></div>
 </footer>
 <dialog id="business-card" aria-label="Визитка Таира" data-label="Tair’s business card">
   <button id="card-close" class="round" aria-label="Закрыть визитку" data-label="Close business card"><svg aria-hidden="true"><use href="#cross"/></svg></button>
   <div class="card-desk">
     <article class="card-paper">
-      <div class="card-top">
-        <img src="./t.svg" width="36" height="48" alt="T AIR">
-        <button id="card-save">
-          <span data-en="Save contact">Сохранить контакт</span>
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M3 15v3a3 3 0 0 0 3 3h12a3 3 0 0 0 3-3v-3"/></svg>
-        </button>
-      </div>
-      <div class="card-identity">
-        <div class="card-name">
-          <h2 data-en="Tair">Таир</h2>
-          <span class="card-private">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 4v3"/></svg>
-            <span data-en="Surname classified">Фамилия засекречена</span>
-          </span>
+      <div class="card-sheet">
+        <div class="card-face" id="card-front">
+          <div class="card-stock">
+            <div class="card-top">
+              <img src="./t.svg" width="36" height="48" alt="T AIR">
+              <button id="card-save">
+                <span data-en="Save contact">Сохранить контакт</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v13m-5-5 5 5 5-5M3 15v3a3 3 0 0 0 3 3h12a3 3 0 0 0 3-3v-3"/></svg>
+              </button>
+            </div>
+            <div class="card-identity">
+              <div class="card-name">
+                <h2 data-en="Tair">Таир</h2>
+                <span class="card-private">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 4v3"/></svg>
+                  <span data-en="Surname classified">Фамилия засекречена</span>
+                </span>
+              </div>
+              <p class="card-role" data-en="Web designer and creative developer">Веб-дизайнер и креативный разработчик</p>
+              <p class="card-skills" data-en="I build websites and apps, animate interfaces and design sound.">Создаю сайты и приложения, анимирую интерфейсы и работаю со звуком.</p>
+            </div>
+            <div class="card-links">
+              <a class="card-write" href="https://t.me/tair0_bot" target="_blank" rel="noopener noreferrer">
+                <span data-en="Message on Telegram">Написать в Telegram</span><svg aria-hidden="true"><use href="#external"/></svg>
+              </a>
+              <a href="https://github.com/Taison2203" target="_blank" rel="noopener noreferrer">GitHub<svg aria-hidden="true"><use href="#external"/></svg></a>
+              <a href="https://mastodon.social/@tair2203" target="_blank" rel="noopener noreferrer">Mastodon<svg aria-hidden="true"><use href="#external"/></svg></a>
+            </div>
+            <i class="dogear" aria-hidden="true"></i>
+          </div>
+          <button type="button" class="turn-card" aria-controls="card-back">
+            <span data-en="Feedback">Обратная связь</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h7a8 8 0 0 1 8 8v4m-5-5 5 5 5-5" transform="translate(-2 0)"/></svg>
+          </button>
         </div>
-        <p class="card-role" data-en="Web designer and creative developer">Веб-дизайнер и креативный разработчик</p>
-        <p class="card-skills" data-en="I build websites and apps, animate interfaces and design sound.">Создаю сайты и приложения, анимирую интерфейсы и работаю со звуком.</p>
-      </div>
-      <div class="card-links">
-        <a class="card-write" href="https://t.me/tair0_bot" target="_blank" rel="noopener noreferrer">
-          <span data-en="Message on Telegram">Написать в Telegram</span><svg aria-hidden="true"><use href="#external"/></svg>
-        </a>
-        <a href="https://github.com/Taison2203" target="_blank" rel="noopener noreferrer">GitHub<svg aria-hidden="true"><use href="#external"/></svg></a>
-        <a href="https://mastodon.social/@tair2203" target="_blank" rel="noopener noreferrer">Mastodon<svg aria-hidden="true"><use href="#external"/></svg></a>
+        <div class="card-face" id="card-back" inert>
+          <div class="card-stock">
+            <div class="card-top">
+              <img src="./t.svg" width="36" height="48" alt="T AIR">
+              <a href="https://t.me/tair0_bot" target="_blank" rel="noopener noreferrer">@tair0_bot <svg aria-hidden="true"><use href="#external"/></svg></a>
+            </div>
+            <div class="card-message">
+              <label for="feedback" data-en="Feedback">Обратная связь</label>
+              <textarea id="feedback" rows="3" maxlength="600" aria-describedby="feedback-hint" placeholder="Что понравилось? Что можно улучшить?"></textarea>
+              <span id="feedback-count" aria-hidden="true">0 / 600</span>
+            </div>
+            <div class="feedback-actions">
+              <button id="feedback-copy" disabled>
+                <span data-en="Copy feedback">Скопировать отзыв</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v9a1 1 0 0 0 1 1h1"/></svg>
+              </button>
+              <a id="feedback-send" href="https://t.me/tair0_bot" target="_blank" rel="noopener noreferrer" hidden>
+                <span data-en="Open Telegram">Открыть Telegram</span><svg aria-hidden="true"><use href="#external"/></svg>
+              </a>
+              <p id="feedback-hint" role="status"></p>
+            </div>
+            <i class="dogear" aria-hidden="true"></i>
+          </div>
+          <button type="button" class="turn-card" aria-controls="card-front">
+            <span data-en="Business card">К визитке</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h7a8 8 0 0 1 8 8v4m-5-5 5 5 5-5" transform="translate(-2 0)"/></svg>
+          </button>
+        </div>
       </div>
     </article>
   </div>
